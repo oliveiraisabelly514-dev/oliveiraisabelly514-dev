@@ -29,9 +29,7 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 ---
 
 <!-- 💻 TECNOLOGIAS -->
-<div align="center">
-  <img src="technologies-tools.svg" width="75%" alt="Technologies and Tools" />
-</div>
+<h2 align="center">୨୧ Technologies &amp; Tools ୨୧</h2>
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=html,css,js,c,cs,mysql,git,github,figma,vscode&theme=dark" />
@@ -40,9 +38,7 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 ---
 
-<div align="center">
-  <img src="github-stats.svg" width="75%" alt="Título animado: Github Stats" />
-</div>
+<h2 align="center">🎀 Github Stats 🎀</h2>
 
 <br/>
 
@@ -64,9 +60,7 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 ---
 
 <!-- 👾 PAC-MAN -->
-<div align="center">
-  <img src="pacman-title.svg" width="75%" alt="Título animado: Pac-Man Contributions" />
-</div>
+<h2 align="center">୨୧ 👾 Pac-Man Contributions ୨୧</h2>
 
 <div align="center">
 
