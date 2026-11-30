@@ -2,7 +2,7 @@
 
 <img src="banner-pixel.png" width="100%" alt="Banner pixel art"/>
 
-<img src="titulo-perfil-v2.svg" width="100%" alt="Isabelly Oliveira" />
+<h2 align="center">୨୧ 🌷 Isabelly Oliveira ୨୧</h2>
 
 ### `Full Stack Developer em progresso`
 
