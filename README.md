@@ -11,11 +11,6 @@
 </div>
 
 ---
-<!-- 🌙 FLORESTA ENCANTADA -->
-<div align="center">
-  <img src="floresta-encantada-banner.gif" width="100%" />
-</div>
-
 <!-- 🐇 SOBRE MIM -->
 <h2 align="center">୨୧ Sobre mim ୨୧</h2><div align="center">
 
