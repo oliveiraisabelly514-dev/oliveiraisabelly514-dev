@@ -2,7 +2,7 @@
 
 <img src="banner-pixel.png" width="100%" alt="Banner pixel art"/>
 
-<h2 align="center">୨୧ 🌷 Isabelly Oliveira ୨୧</h2>
+<h2 align="center"> 🌷 Isabelly Macedo 🌷</h2>
 
 ### `Full Stack Developer em progresso`
 
