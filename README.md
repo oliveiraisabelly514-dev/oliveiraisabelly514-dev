@@ -2,7 +2,7 @@
 
 <img src="banner-pixel.png" width="100%" alt="Banner pixel art"/>
 
-<img src="titulo-perfil.svg" width="100%" alt="Isabelly Oliveira Macedo dos Santos" />
+<img src="titulo-perfil.svg" width="100%" alt="Isabelly Oliveira" />
 
 ### `Full Stack Developer em progresso`
 
@@ -13,7 +13,7 @@
 ---
 
 <!-- 🐇 SOBRE MIM -->
-<h2 align="center">୨୧ 🦋Sobre mim ୨୧</h2>
+<h2 align="center">୨୧ 🦋 Sobre mim ୨୧</h2>
 <div align="center">
 
 ♡ Oi, é um prazer ter você por aqui. Eu sou a Isabelly! ♡
@@ -29,7 +29,7 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 ---
 
 <!-- 💻 TECNOLOGIAS -->
-<h2 align="center">୨୧ 👩🏻‍💻Technologies &amp; Tools ୨୧</h2>
+<h2 align="center">୨୧ 👩🏻‍💻 Technologies &amp; Tools ୨୧</h2>
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=html,css,js,c,cs,mysql,git,github,figma,vscode&theme=dark" />
