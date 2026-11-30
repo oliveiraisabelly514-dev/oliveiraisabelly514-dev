@@ -7,9 +7,8 @@
   <g fill="#FFA6D5" font-family="Segoe UI,Arial,sans-serif" font-size="20">
     <text x="90" y="40">✿</text><text x="990" y="73">✿</text>
     <text x="360" y="20" font-size="13">✦</text><text x="725" y="88" font-size="13">✧</text>
-    <animate attributeName="opacity" values=".45;.85;.45" dur="5s" repeatCount="indefinite"/>
+
   </g>
   <text x="550" y="64" text-anchor="middle" fill="url(#g)" stroke="#8F42B5" stroke-width=".6" paint-order="stroke" font-family="Segoe UI,Arial,sans-serif" font-size="40" font-weight="700" filter="url(#glow)">🌷 Isabelly Oliveira 🌷
-    <animate attributeName="opacity" values=".82;1;.82" dur="5s" repeatCount="indefinite"/>
   </text>
 </svg>
