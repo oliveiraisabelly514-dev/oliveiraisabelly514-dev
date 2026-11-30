@@ -2,7 +2,7 @@
 
 <img src="banner-pixel.png" width="100%" alt="Banner pixel art"/>
 
-<img src="titulo-perfil.svg" width="100%" alt="Isabelly Oliveira" />
+<img src="titulo-perfil.svg?v=2" width="100%" alt="Isabelly Oliveira" />
 
 ### `Full Stack Developer em progresso`
 
