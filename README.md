@@ -49,13 +49,18 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 ---
 
-<h2 align="center"> GitHub Stats</h2>
+
+<h2 align="center">🎀 GitHub Statistics 🎀</h2>
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=oliveiraisabelly514-dev&show_icons=true&theme=tokyonight&hide_border=true&title_color=d68bff&icon_color=ff80c8" />
+<img height="170"
+src="https://github-readme-stats.vercel.app/api?username=oliveiraisabelly514-dev&show_icons=true&include_all_commits=true&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=E8A4F0&icon_color=FF8FCF&text_color=E6D9F2&border_radius=15" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oliveiraisabelly514-dev&layout=compact&theme=tokyonight&hide_border=true&title_color=d68bff" />
+<img height="170"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=oliveiraisabelly514-dev&layout=compact&langs_count=6&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=E8A4F0&text_color=E6D9F2&border_radius=15" />
+
+<br>
 
 </div>
 
@@ -69,7 +74,18 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 <!-- Pac-Man animation will be configured soon -->
 
-*Loading my contribution adventure...* ✨
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oliveiraisabelly514-dev/oliveiraisabelly514-dev/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oliveiraisabelly514-dev/oliveiraisabelly514-dev/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/oliveiraisabelly514-dev/oliveiraisabelly514-dev/output/pacman-contribution-graph.svg" width="100%">
+</picture>
+
+*୨ৎ✨*
+
+</div>
 
 </div>
 
