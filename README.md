@@ -12,8 +12,7 @@
 
 ---
 
-## Sobre mim
-
+## ꕤ Sobre mim
 <div align="center">
 
 ♡ Oi, é um prazer ter você por aqui. Eu sou a Isabelly! ♡
@@ -28,7 +27,7 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 ---
 
-## Technologies & Tools
+## ꕤ Technologies & Tools
 
 <div align="center">
 
