@@ -22,7 +22,7 @@ Estudante de Sistemas de Informação e apaixonada por tecnologia.
 
 Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha de código.
 
-✧ Desenvolvendo habilidades e construindo meu caminho na programação.
+✧ Desenvolvendo habilidades e construindo meu caminho na programação. ✧
 
 </div>
 
