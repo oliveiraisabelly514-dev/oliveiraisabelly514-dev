@@ -2,7 +2,7 @@
 
 <img src="banner-pixel.png" width="100%" alt="Banner pixel art"/>
 
-<h2 align="center"> ୨୧ 🌷 Isabelly Oliveira ୨୧</h2>
+<h2 align="center"> ୨୧ 🌷 Isabelly Macedo ୨୧</h2>
 
 ### `Full Stack Developer em progresso`
 
@@ -29,7 +29,7 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 ---
 
 <!-- 💻 TECNOLOGIAS -->
-<h2 align="center">୨୧ Technologies &amp; Tools ୨୧</h2>
+<h2 align="center">୨୧ 👩🏻‍💻 Technologies &amp; Tools ୨୧</h2>
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=html,css,js,c,cs,mysql,git,github,figma,vscode&theme=dark" />
