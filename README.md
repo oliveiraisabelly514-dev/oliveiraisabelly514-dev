@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <img src="banner-pixel.png" width="100%" alt="Banner pixel art da Isabelly"/>
@@ -94,7 +93,4 @@ src="https://github-readme-stats.vercel.app/api/top-langs/?username=oliveiraisab
 ---
 
 <div align="center">
-
-### 🎀 Muito obrigada por visitar meu perfil!
-
 </div>
