@@ -94,7 +94,5 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
   <h1>♡🧸🦢♡</h1>
 
   <h3>Obrigada por visitar meu perfil!</h3>
-
-  <em>Continue explorando, aprendendo e criando...</em>
-
+  
 </div>
