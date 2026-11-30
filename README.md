@@ -12,8 +12,8 @@
 
 ---
 
-## ꕤ Sobre mim
-<div align="center">
+<!-- 🐇 SOBRE MIM -->
+<h2 align="center">୨୧ Sobre mim ୨୧</h2><div align="center">
 
 ♡ Oi, é um prazer ter você por aqui. Eu sou a Isabelly! ♡
 
@@ -27,8 +27,9 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 ---
 
-## ꕤ Technologies & Tools
+<!-- 💻 TECNOLOGIAS -->
 
+<h2 align="center">୨୧  Technologies & Tools ୨୧</h2>
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=html,css,js,c,cs,mysql,git,github,figma,vscode&theme=dark" />
@@ -68,7 +69,9 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 ---
 ---
+<!-- 👾 PAC-MAN -->
 
+<h2 align="center">୨୧ 👾 Pac-Man Contributions ୨୧</h2>
 
 <div align="center">
 
