@@ -11,8 +11,12 @@
 </div>
 
 ---
+
 <!-- 🐇 SOBRE MIM -->
-<h2 align="center">୨୧ Sobre mim ୨୧</h2><div align="center">
+<div align="center">
+  <img src="sobre-mim.svg" width="75%" alt="Título animado: Sobre mim" />
+</div>
+<div align="center">
 
 ♡ Oi, é um prazer ter você por aqui. Eu sou a Isabelly! ♡
 
