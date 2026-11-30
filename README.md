@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="banner-pixel.png" width="100%" alt="Banner pixel art da Isabelly"/>
-
-<br>
+<img src="banner-pixel.png" width="100%" alt="Banner pixel art"/>
 
 # 🌷 Isabelly Oliveira Macedo dos Santos 🌷
 
@@ -10,33 +8,27 @@
 
 *Transformando ideias em código e criatividade!*
 
-<br>
-
 </div>
 
 ---
 
-<h2 align="center"> ・˚⋆ ˚｡Sobre mim・˚ ⋆ ˚｡</h2>
+## Sobre mim
 
 <div align="center">
 
- Olá, prazer em ter você por aqui! Eu sou a Isabelly e seja muito bem-vindo(a) ao meu mundo.
-
-<br>
+♡ Oi, é um prazer ter você por aqui. Eu sou a Isabelly! ♡
 
 Estudante de Sistemas de Informação e apaixonada por tecnologia.
 
 Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha de código.
 
-✧ Desenvolvendo habilidades e construindo meu caminho na programação ✧
+✧ Desenvolvendo habilidades e construindo meu caminho na programação.
 
 </div>
 
-<br>
-
 ---
 
-<h2 align="center"> Technologies & Tools</h2>
+## Technologies & Tools
 
 <div align="center">
 
@@ -44,53 +36,63 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 </div>
 
-<br>
+---
 
 ---
 
+<h2 align="center">🎀 Github Stats 🎀</h2>
 
-<h2 align="center">🎀 GitHub Statistics 🎀</h2>
+<p align="center">
+</p>
+
+<br/>
 
 <div align="center">
 
-<img height="170"
-src="https://github-readme-stats.vercel.app/api?username=oliveiraisabelly514-dev&show_icons=true&include_all_commits=true&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=E8A4F0&icon_color=FF8FCF&text_color=E6D9F2&border_radius=15" />
-
-<img height="170"
-src="https://github-readme-stats.vercel.app/api/top-langs/?username=oliveiraisabelly514-dev&layout=compact&langs_count=6&theme=midnight-purple&hide_border=true&bg_color=0D1117&title_color=E8A4F0&text_color=E6D9F2&border_radius=15" />
-
-<br>
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github-readme-stats.vercel.app/api?username=oliveiraisabelly514-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1B1425&title_color=E6A4FF&icon_color=FF91C8&text_color=FFFFFF" width="100%" />
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oliveiraisabelly514-dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=1B1425&title_color=E6A4FF&text_color=FFFFFF" width="100%" />
+    </td>
+  </tr>
+</table>
 
 </div>
 
-<br>
+<br/>
+
+<p align="center">
+</p>
 
 ---
-
-<h2 align="center">👾 Pac-Man Contributions</h2>
-
-<div align="center">
-
-<!-- Pac-Man animation will be configured soon -->
+---
 
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/oliveiraisabelly514-dev/oliveiraisabelly514-dev/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/oliveiraisabelly514-dev/oliveiraisabelly514-dev/output/pacman-contribution-graph.svg">
-  <img alt="Pac-Man comendo o gráfico de contribuições" src="https://raw.githubusercontent.com/oliveiraisabelly514-dev/oliveiraisabelly514-dev/output/pacman-contribution-graph.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/oliveiraisabelly514-dev/oliveiraisabelly514-dev/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/oliveiraisabelly514-dev/oliveiraisabelly514-dev/output/pacman-contribution-graph.svg">
+  <img
+    src="https://raw.githubusercontent.com/oliveiraisabelly514-dev/oliveiraisabelly514-dev/output/pacman-contribution-graph-dark.svg"
+    width="100%"
+    alt="Pac-Man Contributions">
 </picture>
 
-*୨ৎ✨*
-
 </div>
 
-</div>
-
-<br>
-
----
 
 <div align="center">
+
+  <h1>♡🧸🦢♡</h1>
+
+  <h3>Obrigada por visitar meu perfil!</h3>
+
+  <em>Continue explorando, aprendendo e criando...</em>
+
 </div>
