@@ -31,9 +31,7 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 ---
 
 <!-- 💻 TECNOLOGIAS -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/oliveiraisabelly514-dev/oliveiraisabelly514-dev/main/technologies-tools.svg" width="75%" alt="Título animado: Technologies and Tools" />
-</div>
+<h2 align="center">୨୧ Technologies &amp; Tools ୨୧</h2>
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=html,css,js,c,cs,mysql,git,github,figma,vscode&theme=dark" />
