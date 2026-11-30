@@ -2,7 +2,7 @@
 
 <img src="banner-pixel.png" width="100%" alt="Banner pixel art"/>
 
-# 🌷 Isabelly Oliveira Macedo dos Santos 🌷
+<img src="titulo-perfil.svg" width="100%" alt="Isabelly Oliveira Macedo dos Santos" />
 
 ### `Full Stack Developer em progresso`
 
@@ -31,8 +31,9 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 ---
 
 <!-- 💻 TECNOLOGIAS -->
-
-<h2 align="center">୨୧  Technologies & Tools ୨୧</h2>
+<div align="center">
+  <img src="technologies-tools.svg" width="75%" alt="Título animado: Technologies and Tools" />
+</div>
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=html,css,js,c,cs,mysql,git,github,figma,vscode&theme=dark" />
@@ -41,12 +42,9 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 ---
 
----
-
-<h2 align="center">🎀 Github Stats 🎀</h2>
-
-<p align="center">
-</p>
+<div align="center">
+  <img src="github-stats.svg" width="65%" alt="Título animado: Github Stats" />
+</div>
 
 <br/>
 
@@ -65,16 +63,12 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 </div>
 
-<br/>
-
-<p align="center">
-</p>
-
 ---
----
+
 <!-- 👾 PAC-MAN -->
-
-<h2 align="center">୨୧ 👾 Pac-Man Contributions ୨୧</h2>
+<div align="center">
+  <img src="pacman-title.svg" width="80%" alt="Título animado: Pac-Man Contributions" />
+</div>
 
 <div align="center">
 
@@ -91,11 +85,10 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 </div>
 
-
 <div align="center">
 
   <h1>♡🧸🦢♡</h1>
 
   <h3>Obrigada por visitar meu perfil!</h3>
-  
+
 </div>
