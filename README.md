@@ -13,7 +13,7 @@
 ---
 
 <!-- 🐇 SOBRE MIM -->
-<h2 align="center">୨୧ Sobre mim ୨୧</h2>
+<h2 align="center">୨୧ 🦋Sobre mim ୨୧</h2>
 <div align="center">
 
 ♡ Oi, é um prazer ter você por aqui. Eu sou a Isabelly! ♡
@@ -81,6 +81,6 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
   <h1>♡🧸🦢♡</h1>
 
-  <h3>Obrigada por visitar meu perfil!</h3>
+  <h3>Obrigada pela visita!</h3>
 
 </div>
