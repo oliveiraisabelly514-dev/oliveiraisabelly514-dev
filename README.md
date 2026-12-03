@@ -38,11 +38,22 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 ---
 
-<h2 align="center">🎀 Linguagens mais utilizadas 🎀</h2>
+<h2 align="center">🎀 GitHub Stats 🎀</h2>
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oliveiraisabelly514-dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=1B1425&title_color=E6A4FF&text_color=FFFFFF" width="40%" />
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=oliveiraisabelly514-dev&theme=tokyonight" width="100%" alt="Estatísticas do GitHub" />
+    </td>
+    <td align="center" width="50%">
+      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=oliveiraisabelly514-dev&theme=tokyonight" width="100%" alt="Linguagens dos repositórios" />
+    </td>
+  </tr>
+</table>
+
+<img src="https://streak-stats.demolab.com?user=oliveiraisabelly514-dev&theme=tokyonight&hide_border=true&background=1B1425&ring=E6A4FF&fire=FF91C8&currStreakLabel=E6A4FF" width="65%" alt="Sequência de contribuições" />
 
 </div>
 
