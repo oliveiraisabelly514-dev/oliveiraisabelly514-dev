@@ -40,7 +40,7 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 <div align="center">
 
-<img src="stats-sparkles.svg" width="100%" alt="Pequenos brilhos animados" />
+<img src="stats-sparkles.svg?v=4" width="100%" height="8" alt="Linha de brilhos minúsculos" />
 
 </div>
 
@@ -48,18 +48,12 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 <div align="center">
 
-<table width="52%">
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=oliveiraisabelly514-dev&theme=tokyonight" width="100%" alt="Estatísticas do GitHub" />
-    </td>
-    <td align="center" width="50%">
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=oliveiraisabelly514-dev&theme=tokyonight" width="100%" alt="Linguagens dos repositórios" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=oliveiraisabelly514-dev&theme=tokyonight" width="38%" alt="Estatísticas do GitHub" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=oliveiraisabelly514-dev&theme=tokyonight" width="38%" alt="Linguagens dos repositórios" />
+</p>
 
-<img src="https://streak-stats.demolab.com?user=oliveiraisabelly514-dev&theme=tokyonight&hide_border=true&background=1B1425&ring=E6A4FF&fire=FF91C8&currStreakLabel=E6A4FF" width="50%" alt="Sequência de contribuições" />
+<img src="https://streak-stats.demolab.com?user=oliveiraisabelly514-dev&theme=tokyonight&hide_border=true&background=1B1425&ring=E6A4FF&fire=FF91C8&currStreakLabel=E6A4FF" width="38%" alt="Sequência de contribuições" />
 
 </div>
 
