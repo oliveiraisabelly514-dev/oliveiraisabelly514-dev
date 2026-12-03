@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="22" viewBox="0 0 760 22">
+<defs><linearGradient id="star"><stop stop-color="#D98BFF"/><stop offset="1" stop-color="#FF9ED8"/></linearGradient><filter id="glow"><feGaussianBlur stdDeviation="1.4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<g fill="url(#star)" filter="url(#glow)">
+<path d="M110 2 L113 8 L120 11 L113 14 L110 20 L107 14 L100 11 L107 8Z"><animate attributeName="opacity" values=".45;1;.45" dur="1.2s" repeatCount="indefinite"/></path>
+<path d="M380 1 L383 7 L390 10 L383 13 L380 19 L377 13 L370 10 L377 7Z"><animate attributeName="opacity" values="1;.4;1" dur="1.5s" repeatCount="indefinite"/></path>
+<path d="M650 2 L653 8 L660 11 L653 14 L650 20 L647 14 L640 11 L647 8Z"><animate attributeName="opacity" values=".4;1;.4" dur="1.9s" repeatCount="indefinite"/></path>
+</g></svg>
