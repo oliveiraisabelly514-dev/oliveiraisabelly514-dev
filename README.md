@@ -38,25 +38,13 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 ---
 
-<h2 align="center">🎀 Github Stats 🎀</h2>
-
-<br/>
+<h2 align="center">🎀 Linguagens mais utilizadas 🎀</h2>
 
 <div align="center">
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=oliveiraisabelly514-dev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=1B1425&title_color=E6A4FF&icon_color=FF91C8&text_color=FFFFFF" width="100%" />
-    </td>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oliveiraisabelly514-dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=1B1425&title_color=E6A4FF&text_color=FFFFFF" width="100%" />
-    </td>
-  </tr>
-</table>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oliveiraisabelly514-dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=1B1425&title_color=E6A4FF&text_color=FFFFFF" width="55%" />
 
 </div>
-
 ---
 
 <!-- 👾 PAC-MAN -->
