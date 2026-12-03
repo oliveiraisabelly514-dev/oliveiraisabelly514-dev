@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="110" viewBox="0 0 760 110">
+  <defs>
+    <linearGradient id="pink" x1="0" x2="1"><stop offset="0" stop-color="#D98BFF"/><stop offset=".5" stop-color="#FF9ED8"/><stop offset="1" stop-color="#D98BFF"/></linearGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <g fill="url(#pink)" filter="url(#glow)">
+    <path d="M95 18 L103 42 L127 50 L103 58 L95 82 L87 58 L63 50 L87 42 Z">
+      <animate attributeName="opacity" values=".25;1;.25" dur="1.4s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="scale" values=".72  .72;1.12 1.12;.72 .72" dur="1.4s" repeatCount="indefinite" additive="sum"/>
+    </path>
+    <path d="M380 7 L392 39 L424 51 L392 63 L380 95 L368 63 L336 51 L368 39 Z">
+      <animate attributeName="opacity" values=".35;1;.35" dur="1.8s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="scale" values=".8 .8;1.08 1.08;.8 .8" dur="1.8s" repeatCount="indefinite" additive="sum"/>
+    </path>
+    <path d="M665 18 L673 42 L697 50 L673 58 L665 82 L657 58 L633 50 L657 42 Z">
+      <animate attributeName="opacity" values=".2;1;.2" dur="1.2s" repeatCount="indefinite"/>
+      <animateTransform attributeName="transform" type="scale" values=".7 .7;1.15 1.15;.7 .7" dur="1.2s" repeatCount="indefinite" additive="sum"/>
+    </path>
+  </g>
+  <g fill="#FFE3F4">
+    <circle cx="205" cy="28" r="4"><animate attributeName="r" values="2;5;2" dur="1s" repeatCount="indefinite"/></circle>
+    <circle cx="275" cy="82" r="3"><animate attributeName="opacity" values=".1;1;.1" dur="1.3s" repeatCount="indefinite"/></circle>
+    <circle cx="500" cy="23" r="4"><animate attributeName="opacity" values=".15;1;.15" dur="1.1s" repeatCount="indefinite"/></circle>
+    <circle cx="555" cy="84" r="3"><animate attributeName="r" values="2;5;2" dur="1.5s" repeatCount="indefinite"/></circle>
+  </g>
+</svg>
