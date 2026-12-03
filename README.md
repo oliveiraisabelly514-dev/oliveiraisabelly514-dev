@@ -40,7 +40,7 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 <div align="center">
 
-<img src="stats-sparkles.svg" width="30%" alt="Brilhos pixel art animados" />
+<img src="stats-sparkles.svg" width="100%" alt="Pequenos brilhos animados" />
 
 </div>
 
