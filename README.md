@@ -42,9 +42,10 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oliveiraisabelly514-dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=1B1425&title_color=E6A4FF&text_color=FFFFFF" width="55%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=oliveiraisabelly514-dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=1B1425&title_color=E6A4FF&text_color=FFFFFF" width="40%" />
 
 </div>
+
 ---
 
 <!-- 👾 PAC-MAN -->
