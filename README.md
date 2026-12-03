@@ -48,18 +48,14 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 <div align="center">
 
-<img src="stats-sparkles.svg?v=5" width="100%" height="8" alt="Linha de brilhos minúsculos" />
-
-</div>
-
-<div align="center">
-
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=oliveiraisabelly514-dev&theme=tokyonight" width="38%" alt="Estatísticas do GitHub" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=oliveiraisabelly514-dev&theme=tokyonight" width="38%" alt="Linguagens dos repositórios" />
 </p>
 
 <img src="https://streak-stats.demolab.com?user=oliveiraisabelly514-dev&theme=tokyonight&hide_border=true&background=1B1425&ring=E6A4FF&fire=FF91C8&currStreakLabel=E6A4FF" width="38%" alt="Sequência de contribuições" />
+
+<img src="stats-sparkles.svg?v=6" width="100%" height="8" alt="Linha de brilhos minúsculos" />
 
 </div>
 
