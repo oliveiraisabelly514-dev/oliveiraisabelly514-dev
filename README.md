@@ -40,7 +40,7 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 <div align="center">
 
-<img src="stats-sparkle-cluster.svg?v=1" width="320" height="76" alt="Brilhos rosa e lilás animados" />
+<p align="center"><img src="stats-sparkle-cluster.svg?v=2" width="320" height="76" alt="Brilhos rosa e lilás animados" /></p>
 
 </div>
 
@@ -53,7 +53,7 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=oliveiraisabelly514-dev&theme=tokyonight" width="38%" alt="Linguagens dos repositórios" />
 </p>
 
-<img src="https://streak-stats.demolab.com?user=oliveiraisabelly514-dev&theme=tokyonight&hide_border=true&background=1B1425&ring=E6A4FF&fire=FF91C8&currStreakLabel=E6A4FF" width="38%" alt="Sequência de contribuições" />
+<p align="center"><img src="https://streak-stats.demolab.com?user=oliveiraisabelly514-dev&theme=tokyonight&hide_border=true&background=1B1425&ring=E6A4FF&fire=FF91C8&currStreakLabel=E6A4FF" width="38%" alt="Sequência de contribuições" /></p>
 
 <img src="stats-sparkle-cluster.svg?v=1" width="320" height="76" alt="Brilhos rosa e lilás animados" />
 
