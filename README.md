@@ -42,7 +42,7 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 <div align="center">
 
-<table>
+<table width="80%">
   <tr>
     <td align="center" width="50%">
       <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=oliveiraisabelly514-dev&theme=tokyonight" width="100%" alt="Estatísticas do GitHub" />
@@ -53,7 +53,7 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
   </tr>
 </table>
 
-<img src="https://streak-stats.demolab.com?user=oliveiraisabelly514-dev&theme=tokyonight&hide_border=true&background=1B1425&ring=E6A4FF&fire=FF91C8&currStreakLabel=E6A4FF" width="65%" alt="Sequência de contribuições" />
+<img src="https://streak-stats.demolab.com?user=oliveiraisabelly514-dev&theme=tokyonight&hide_border=true&background=1B1425&ring=E6A4FF&fire=FF91C8&currStreakLabel=E6A4FF" width="50%" alt="Sequência de contribuições" />
 
 </div>
 
