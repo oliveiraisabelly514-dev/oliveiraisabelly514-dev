@@ -40,7 +40,7 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 <div align="center">
 
-<p align="center"><img src="stats-sparkle-cluster.svg?v=2" width="320" height="76" alt="Brilhos rosa e lilás animados" /></p>
+<p align="center"><img src="stats-sparkle-cluster.svg?v=3" width="150" height="36" alt="Brilhos rosa e lilás animados" /></p>
 
 </div>
 
