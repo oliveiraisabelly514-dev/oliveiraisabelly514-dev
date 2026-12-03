@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner-pixel.gif" width="100%" alt="Banner pixel art animado"/>
+<img src="Estação%20de%20Código%20Noturna%20em%20Pixel%20Art.png" width="100%" alt="Banner pixel art de uma estação gamer e de programação à noite"/>
 
 <h2 align="center"><strong>🌷 Isabelly Oliveira Macedo dos Santos 🌷</strong></h2>
 
