@@ -38,6 +38,12 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 ---
 
+<div align="center">
+
+<img src="stats-star-top.svg" width="100%" height="30" alt="Estrela reluzente" />
+
+</div>
+
 <h2 align="center">🎀 GitHub Stats 🎀</h2>
 
 <div align="center">
@@ -49,7 +55,7 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 <img src="https://streak-stats.demolab.com?user=oliveiraisabelly514-dev&theme=tokyonight&hide_border=true&background=1B1425&ring=E6A4FF&fire=FF91C8&currStreakLabel=E6A4FF" width="38%" alt="Sequência de contribuições" />
 
-<img src="stats-sparkles.svg?v=6" width="100%" height="8" alt="Linha de brilhos minúsculos" />
+<img src="stats-stars-bottom.svg" width="100%" height="30" alt="Duas estrelas reluzentes" />
 
 </div>
 
