@@ -1,17 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="320" height="76" viewBox="0 0 320 76">
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="36" viewBox="0 0 150 36">
 <defs>
- <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffaff"/><stop offset=".55" stop-color="#f3baff"/><stop offset="1" stop-color="#d66cff"/></linearGradient>
- <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2.3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <path id="spark" d="M0-16 C2.8-4.5 4.5-2.8 16 0 C4.5 2.8 2.8 4.5 0 16 C-2.8 4.5-4.5 2.8-16 0 C-4.5-2.8-2.8-4.5 0-16Z"/>
+ <linearGradient id="s" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffaff"/><stop offset=".55" stop-color="#f3baff"/><stop offset="1" stop-color="#d66cff"/></linearGradient>
+ <filter id="g" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="1.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
-<g filter="url(#glow)" fill="url(#shine)" stroke="#eab0ff" stroke-width="1">
- <g transform="translate(160 38)"><use href="#spark"><animateTransform attributeName="transform" type="scale" values=".92;1.12;.92" dur="2.2s" repeatCount="indefinite"/></use></g>
- <g transform="translate(112 21) scale(.53)"><use href="#spark"><animate attributeName="opacity" values=".55;1;.55" dur="1.7s" repeatCount="indefinite"/></use></g>
- <g transform="translate(208 54) scale(.60)"><use href="#spark"><animate attributeName="opacity" values="1;.5;1" dur="2s" repeatCount="indefinite"/></use></g>
+<g fill="url(#s)" stroke="#eab0ff" stroke-width=".7" filter="url(#g)">
+ <path d="M75 4 C77.5 12 79 13.5 87 18 C79 20.5 77.5 22 75 32 C72.5 22 71 20.5 63 18 C71 13.5 72.5 12 75 4Z">
+  <animateTransform attributeName="transform" type="scale" values=".92  .92;1.08 1.08;.92 .92" additive="sum" dur="2.2s" repeatCount="indefinite"/>
+ </path>
+ <path d="M48 6 C49.5 11 50.5 12 56 13.5 C50.5 15 49.5 16 48 21 C46.5 16 45.5 15 40 13.5 C45.5 12 46.5 11 48 6Z"><animate attributeName="opacity" values=".55;1;.55" dur="1.7s" repeatCount="indefinite"/></path>
+ <path d="M103 16 C104.8 22 106 23 112 25 C106 26.8 104.8 28 103 34 C101.2 28 100 26.8 94 25 C100 23 101.2 22 103 16Z"><animate attributeName="opacity" values="1;.5;1" dur="2s" repeatCount="indefinite"/></path>
 </g>
 <g fill="#f4caff">
- <rect x="130" y="10" width="4" height="4"><animate attributeName="opacity" values=".2;1;.2" dur="1.5s" repeatCount="indefinite"/></rect>
- <rect x="190" y="13" width="4" height="4"><animate attributeName="opacity" values="1;.2;1" dur="1.8s" repeatCount="indefinite"/></rect>
- <rect x="91" y="51" width="4" height="4"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></rect>
- <rect x="225" y="31" width="4" height="4"><animate attributeName="opacity" values="1;.2;1" dur="1.9s" repeatCount="indefinite"/></rect>
+ <rect x="59" y="3" width="2.5" height="2.5"><animate attributeName="opacity" values=".2;1;.2" dur="1.5s" repeatCount="indefinite"/></rect>
+ <rect x="91" y="6" width="2.5" height="2.5"><animate attributeName="opacity" values="1;.2;1" dur="1.8s" repeatCount="indefinite"/></rect>
+ <rect x="31" y="25" width="2.5" height="2.5"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></rect>
+ <rect x="117" y="17" width="2.5" height="2.5"><animate attributeName="opacity" values="1;.2;1" dur="1.9s" repeatCount="indefinite"/></rect>
 </g></svg>
