@@ -38,12 +38,6 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 ---
 
-<div align="center">
-
-<img src="stats-sparkles.svg?v=4" width="100%" height="8" alt="Linha de brilhos minúsculos" />
-
-</div>
-
 <h2 align="center">🎀 GitHub Stats 🎀</h2>
 
 <div align="center">
