@@ -1,13 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="76" viewBox="0 0 320 76">
 <defs>
- <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffaff"/><stop offset=".5" stop-color="#f4baff"/><stop offset="1" stop-color="#d979ff"/></linearGradient>
- <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
- <path id="star" d="M0 -17 C3 -5 5 -3 17 0 C5 3 3 5 0 17 C-3 5 -5 3 -17 0 C-5 -3 -3 -5 0 -17Z"/>
+ <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffaff"/><stop offset=".55" stop-color="#f3baff"/><stop offset="1" stop-color="#d66cff"/></linearGradient>
+ <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2.3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <path id="spark" d="M0-16 C2.8-4.5 4.5-2.8 16 0 C4.5 2.8 2.8 4.5 0 16 C-2.8 4.5-4.5 2.8-16 0 C-4.5-2.8-2.8-4.5 0-16Z"/>
 </defs>
-<g fill="url(#g)" stroke="#eaa5ff" stroke-width="1.2" filter="url(#glow)">
- <use href="#star" transform="translate(160 38) scale(1.12)"><animate attributeName="opacity" values=".72;1;.72" dur="2.2s" repeatCount="indefinite"/></use>
- <use href="#star" transform="translate(113 22) scale(.55)"><animate attributeName="opacity" values=".5;1;.5" dur="1.8s" repeatCount="indefinite"/></use>
- <use href="#star" transform="translate(207 54) scale(.62)"><animate attributeName="opacity" values="1;.55;1" dur="2s" repeatCount="indefinite"/></use>
+<g filter="url(#glow)" fill="url(#shine)" stroke="#eab0ff" stroke-width="1">
+ <g transform="translate(160 38)"><use href="#spark"><animateTransform attributeName="transform" type="scale" values=".92;1.12;.92" dur="2.2s" repeatCount="indefinite"/></use></g>
+ <g transform="translate(112 21) scale(.53)"><use href="#spark"><animate attributeName="opacity" values=".55;1;.55" dur="1.7s" repeatCount="indefinite"/></use></g>
+ <g transform="translate(208 54) scale(.60)"><use href="#spark"><animate attributeName="opacity" values="1;.5;1" dur="2s" repeatCount="indefinite"/></use></g>
 </g>
-<g fill="#f4c5ff"><rect x="129" y="12" width="4" height="4"><animate attributeName="opacity" values=".2;1;.2" dur="1.5s" repeatCount="indefinite"/></rect><rect x="190" y="13" width="4" height="4"><animate attributeName="opacity" values="1;.2;1" dur="1.7s" repeatCount="indefinite"/></rect><rect x="94" y="52" width="4" height="4"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></rect><rect x="224" y="31" width="4" height="4"><animate attributeName="opacity" values="1;.2;1" dur="1.9s" repeatCount="indefinite"/></rect></g>
-</svg>
+<g fill="#f4caff">
+ <rect x="130" y="10" width="4" height="4"><animate attributeName="opacity" values=".2;1;.2" dur="1.5s" repeatCount="indefinite"/></rect>
+ <rect x="190" y="13" width="4" height="4"><animate attributeName="opacity" values="1;.2;1" dur="1.8s" repeatCount="indefinite"/></rect>
+ <rect x="91" y="51" width="4" height="4"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></rect>
+ <rect x="225" y="31" width="4" height="4"><animate attributeName="opacity" values="1;.2;1" dur="1.9s" repeatCount="indefinite"/></rect>
+</g></svg>
