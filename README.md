@@ -42,7 +42,7 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 <div align="center">
 
-<table width="58%">
+<table width="52%">
   <tr>
     <td align="center" width="50%">
       <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=oliveiraisabelly514-dev&theme=tokyonight" width="100%" alt="Estatísticas do GitHub" />
