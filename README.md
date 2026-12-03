@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner-pixel.png" width="100%" alt="Banner pixel art"/>
+<img src="banner-pixel.gif" width="100%" alt="Banner pixel art animado"/>
 
 <h2 align="center"><strong>🌷 Isabelly Oliveira Macedo dos Santos 🌷</strong></h2>
 
