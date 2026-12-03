@@ -40,7 +40,7 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 <div align="center">
 
-<img src="stats-star-top.svg?v=2" width="100%" height="18" alt="Três estrelas pequenas reluzentes" />
+<img src="stats-stars-top-v2.svg" width="100%" height="22" alt="Três estrelas pequenas reluzentes" />
 
 </div>
 
@@ -55,7 +55,7 @@ Gosto de criar projetos, explorar novas ideias e aprender algo novo a cada linha
 
 <img src="https://streak-stats.demolab.com?user=oliveiraisabelly514-dev&theme=tokyonight&hide_border=true&background=1B1425&ring=E6A4FF&fire=FF91C8&currStreakLabel=E6A4FF" width="38%" alt="Sequência de contribuições" />
 
-<img src="stats-stars-bottom.svg?v=2" width="100%" height="18" alt="Três estrelas pequenas reluzentes" />
+<img src="stats-stars-bottom-v2.svg" width="100%" height="22" alt="Três estrelas pequenas reluzentes" />
 
 </div>
 
